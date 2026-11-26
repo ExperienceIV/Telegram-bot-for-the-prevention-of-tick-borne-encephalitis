@@ -30,6 +30,8 @@ The bot provides:
 
 Its primary mission is to make reliable medical prevention information accessible in a simple conversational format.
 
+**Scope and limitations:** This bot is an educational resource, not a diagnostic tool or a substitute for professional medical care. After a tick bite, seek advice from a healthcare professional about appropriate follow-up; if symptoms develop, seek medical attention promptly.
+
 ---
 
 ## ⚕ Functional Modules
