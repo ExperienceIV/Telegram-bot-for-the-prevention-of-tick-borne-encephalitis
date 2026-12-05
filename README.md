@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:14B8A6,100:99F6E4&height=230&section=header&text=TICK%20DEFENDER%20BOT&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Telegram%20Medical%20Assistant%20for%20Tick-Borne%20Encephalitis%20Prevention&descAlignY=60&descSize=16" />
+<img alt="Tick Defender Bot — Telegram medical assistant for tick-borne encephalitis prevention" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:14B8A6,100:99F6E4&height=230&section=header&text=TICK%20DEFENDER%20BOT&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Telegram%20Medical%20Assistant%20for%20Tick-Borne%20Encephalitis%20Prevention&descAlignY=60&descSize=16" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=700&color=14B8A6&center=true&vCenter=true&width=900&lines=Public+Health+Education+via+Telegram;Tick-Borne+Disease+Prevention+Assistant;Medical+Instructions+%7C+Removal+Methods+%7C+Official+Guidelines" />
+<img alt="Public health education, tick-borne disease prevention and official guidelines" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=700&color=14B8A6&center=true&vCenter=true&width=900&lines=Public+Health+Education+via+Telegram;Tick-Borne+Disease+Prevention+Assistant;Medical+Instructions+%7C+Removal+Methods+%7C+Official+Guidelines" />
 
 </div>
 
@@ -48,7 +48,7 @@ Its primary mission is to make reliable medical prevention information accessibl
 ## 📱 Bot Interface Showcase
 
 <div align="center">
-  <img src="./images/tick_showcase.png" width="95%" />
+  <img src="./images/tick_showcase.png" alt="Tick Defender Bot interface showcase" width="95%" />
 </div>
 
 ---
@@ -70,7 +70,7 @@ Gets official recommendations for further actions
 ## ⚙ Technology Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,vscode,git" />
+<img src="https://skillicons.dev/icons?i=python,vscode,git" alt="Python, Visual Studio Code and Git" />
 </div>
 
 - Python Telegram Bot API
